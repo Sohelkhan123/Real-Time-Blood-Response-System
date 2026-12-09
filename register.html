@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodResponse - Register</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+<header id="hdr"></header>
+<main>
+<section class="auth-sec">
+<div>
+<h1>Create an <span>Account</span></h1>
+<p class="sub">Join our community and help people in need</p>
+<div class="feat"><i class="ic">🩸</i><div><h3>Save Lives</h3><p>Be a part of a life-saving network.</p></div></div>
+<div class="feat"><i class="ic">👥</i><div><h3>Donate Blood</h3><p>Make a difference in someone’s life.</p></div></div>
+<div class="feat"><i class="ic">💓</i><div><h3>Build a Healthier Society</h3><p>Together we can create a blood-safe community.</p></div></div>
+<div class="sl" style="display:inline-block;margin-top:14px">Give Blood...<br>Give Hope...</div>
+</div>
+<div class="card auth-card">
+<h2>Register <span>Now</span></h2><p class="sub">Fill in the details to create your account</p>
+<form id="rf">
+<div class="two"><label>Full Name<input id="n" placeholder="Enter your full name" required></label><label>Email Address<input id="e" type="email" placeholder="Enter your email" required></label></div>
+<div class="two"><label>Phone Number<input id="ph" placeholder="Enter your phone number" pattern="[0-9]{10}" maxlength="10" title="10-digit number" required></label><label>Password<input id="p1" type="password" placeholder="Create a password" minlength="8" required></label></div>
+<label>Confirm Password<input id="p2" type="password" placeholder="Confirm your password" minlength="8" required></label>
+<label>Select User Type</label>
+<div class="roles"><label><input type="radio" name="t" value="Donor" checked><i class="ic">👤</i><br>Donor</label><label><input type="radio" name="t" value="Hospital"><i class="ic">🏥</i><br>Hospital</label><label><input type="radio" name="t" value="Normal User"><i class="ic">👥</i><br>Normal User</label></div>
+<div id="dfields" style="display:none;gap:10px"><label>Blood Group *<select id="bg"></select></label><button type="button" class="btn o s" id="rloc">📍 Save my location (GPS)</button><p class="note" id="rls" style="margin:0">Your location is used only to match you with nearby requests. Your phone stays private unless you accept a request.</p></div>
+<label class="chk"><input type="checkbox" required>I agree to the <a class="r" href="#">Terms &amp; Conditions</a> and <a class="r" href="#">Privacy Policy</a></label>
+<button class="btn"><i class="ic">👤</i> Register</button>
+<p class="note" style="text-align:center">Already have an account? <a class="r" href="login.html"><b>Login</b></a></p>
+</form></div>
+</section>
+</main>
+<footer id="ftr"></footer>
+<div class="toast" id="toast"></div>
+<script src="js/app.js"></script>
+</body>
+</html>

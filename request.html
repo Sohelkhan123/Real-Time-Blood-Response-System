@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloodResponse - Create Request</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="request">
+<header id="hdr"></header>
+<div class="shell"><aside id="side" class="side"></aside>
+<main id="app" class="content">
+<div class="banner"><div><h1>Create <span>Blood Request</span></h1><p>Request blood in an emergency and get help from nearby donors.</p></div><div class="sl">A Small Request<br>Can Save a Life</div></div>
+<div class="g2">
+<div class="card">
+<b class="r"><i class="ic">🩸</i> Request Details</b><p class="note" style="margin:2px 0 12px">Enter the required information to create a blood request.</p>
+<form id="qf">
+<div class="two"><label>Patient Name *<input id="qp" placeholder="Enter patient’s full name" required></label><label>Required Blood Group *<select id="qg" required></select></label></div>
+<div class="two"><label>Units Required *<input id="qu" type="number" min="1" max="20" value="1" required></label><div><label>Urgency Level *</label><div class="radios" style="margin-top:4px"><label><input type="radio" name="u" value="Normal">Normal</label><label><input type="radio" name="u" value="Urgent" checked>Urgent</label><label><input type="radio" name="u" value="Critical">Critical</label></div></div></div>
+<div class="two"><label>Hospital Name *<input id="qh" placeholder="Enter hospital name" required></label><label>Hospital Location *<div class="hint"><input id="ql" placeholder="Enter hospital address or use map" required><a href="#" id="ql2" class="btn s"><i class="ic">📍</i> Select on Map</a></div></label></div>
+<div class="two"><label>Contact Number *<input id="qc" placeholder="Enter contact number" pattern="[0-9]{10}" maxlength="10" title="10-digit number" required></label><label>Additional Contact (Optional)<input id="qc2" placeholder="Enter alternate contact number" maxlength="10"></label></div>
+<label>Additional Information (Optional)<textarea id="qi" placeholder="Enter any additional details (patient condition, required by date/time, etc.)"></textarea></label>
+<label class="chk"><input type="checkbox" required>I confirm that all the information provided is correct and genuine.</label>
+<div class="two"><button type="button" class="btn o" id="qr"><i class="ic">↺</i> Reset</button><button class="btn"><i class="ic">✈️</i> Submit Blood Request</button></div>
+</form></div>
+<div class="stack">
+<div class="card"><b class="r"><i class="ic">ℹ️</i> Important Guidelines</b><ul class="guide" style="margin-top:10px"><li>Provide accurate patient and hospital details.</li><li>Select the correct blood group and units.</li><li>Choose the appropriate urgency level.</li><li>Ensure hospital contact and location are correct.</li><li>Your request will be verified before sharing with donors.</li></ul></div>
+<div class="card help"><b class="r"><i class="ic">📞</i> Need Help?</b><p>Our 24/7 support team is here to assist you.</p><a class="btn full" href="tel:+919876543210">Call Emergency Helpline +91 98765 43210</a></div>
+<div class="card info"><b style="color:var(--blue)"><i class="ic">🔒</i> Your Privacy Matters</b><p>Your information is secure and will only be shared with verified donors and hospitals.</p></div>
+</div></div>
+</main></div>
+<footer id="ftr"></footer>
+<div class="toast" id="toast"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
